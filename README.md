@@ -18,7 +18,10 @@ I enjoy projects where curiosity meets precision — and where data drives real-
 
 ## 🛠️ Tech Stack
 
-<a href="#"><img src="https://skillicons.dev/icons?i=python,postgresql,rust,c,tensorflow,sklearn,opencv,docker,git" height="100"></a>
+<a href="#">
+  <img src="https://skillicons.dev/icons?i=python,postgresql,rust,c,tensorflow,sklearn,opencv,docker,git" height="100">
+  <img src="URL_DEL_LOGO_FABRIC.svg" height="100">
+</a>
 
 ## 📈 Featured Project
 
@@ -30,5 +33,5 @@ Detection of power lines in LiDAR point clouds using local histogram-based algor
 ## 🌍 Let's Connect
 
 📫 [Email](mailto:arturo.ramosrey00@gmail.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/arturo-ramos-rey-data-science/) 
+💼 [LinkedIn](https://www.linkedin.com/in/arturo-ramos-rey-data-engineer/) 
 
