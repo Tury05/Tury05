@@ -18,10 +18,7 @@ I enjoy projects where curiosity meets precision — and where data drives real-
 
 ## 🛠️ Tech Stack
 
-<a href="#">
-  <img src="https://skillicons.dev/icons?i=python,postgresql,rust,c,tensorflow,sklearn,opencv,docker,git" height="100">
-  <img src="https://cdn.simpleicons.org/microsoftfabric" height="100">
-</a>
+<a href="#"><img src="https://skillicons.dev/icons?i=python,postgresql,rust,c,tensorflow,sklearn,opencv,docker,git" height="100"></a>
 
 ## 📈 Featured Project
 
